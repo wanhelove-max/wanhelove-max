@@ -20,11 +20,12 @@
 
 ---
 
-## ⚡ 3 大零登录免费在线工具（纯浏览器本地执行，0 数据上传）
+## ⚡ 4 大免费防封与跨境工具（网页 + Windows 桌面终端）（纯浏览器本地执行，0 数据上传）
 
 - 🔐 **[卡密拆解 & 纯本地离线 2FA 取码器](https://ai.wanhe.info/tools/)**（RFC 6238 WebCrypto TOTP，零上传防盗号）
 - 🌐 **[跨境测网速 & 防封浏览器指纹体检](https://ai.wanhe.info/tools/network-check/)**（Cloudflare Speedtest + FingerprintJS v5 + WebRTC 泄漏检测）
 - 🛡️ **[130+ 中英广告违禁词雷达 & ROAS 巡检](https://ai.wanhe.info/tools/ad-compliance/)**（高转化合规改写 + 保本 ROAS/CSV 巡检 + 18 项 GMC/Meta 预审）
+- 🖥️ **[WANHE Claude 防封安全终端 (Windows 黑客终端客户端)](https://ai.wanhe.info/tools/claude-guard/)** · [GitHub 开源源码与下载](https://github.com/wanhelove-max/wanhe-claude-guard)（18 项启动前硬性安检 + 10 秒断网急停保镖 + A/B/C/D 物理快照隔离）
 
 ---
 
